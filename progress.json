@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-09-22T21:13:50.333Z",
+  "generated_at": "2026-09-27T10:20:34.822Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -26,6 +26,17 @@
       "last_pushed_at": "2026-09-22T21:13:42.379Z",
       "language": "python",
       "lines": 15
+    },
+    "math:7": {
+      "kind": "math",
+      "id": "7",
+      "title": "Vector Operations",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/math-problems/7",
+      "path": "math/0007-vector-operations",
+      "first_solved_at": "2026-09-27T10:20:33.447Z",
+      "last_pushed_at": "2026-09-27T10:20:33.447Z"
     }
   }
 }
