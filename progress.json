@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T00:06:44.618Z",
+  "generated_at": "2026-12-24T00:07:46.697Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -234,9 +234,9 @@
       "url": "https://www.deep-ml.com/problems/328",
       "path": "problems/0328-vector-norms-l1-l2-l-inf-and-the-frobenius-norm",
       "first_solved_at": "2026-12-24T00:06:43.188Z",
-      "last_pushed_at": "2026-12-24T00:06:43.188Z",
+      "last_pushed_at": "2026-12-24T00:07:45.674Z",
       "language": "python",
-      "lines": 37
+      "lines": 36
     }
   }
 }

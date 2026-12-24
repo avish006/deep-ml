@@ -16,20 +16,19 @@ def compute_norm(arr: np.ndarray, norm_type: str) -> float:
     """
     val=0
     if norm_type == 'l1':
-        val= np.sum(abs(arr))
-        return val
+        return np.sum(abs(arr))
+
     elif norm_type == 'l2':
         return np.sqrt(np.sum(np.power(arr,2)))
+
     elif norm_type == 'linf':
         return np.max(abs(arr))
+
     elif norm_type == 'frobenius':
         if np.ndim(arr)!=2:
             raise ValueError
         else:
-            for i in arr:
-                for j in i:
-                    val+=j*j
-            return np.sqrt(val)
+            return np.sqrt(np.sum(np.power(arr,2)))
     else:
         raise ValueError
     
